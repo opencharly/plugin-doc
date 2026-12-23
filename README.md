@@ -19,11 +19,24 @@ site:
     landing: docs/start.md
 ```
 
-- `projection` lists the pages to make: `recipe`, `cli`, `registry`, `candy`, `box`, `plugin` and
-  `landing`. Without it, the site makes all of them.
-- `landing` is the file the landing page is made from, `README.md` unless you name another.
+- `projection` lists the pages to make. Without it, the site makes all of them:
 
-Only `description` is required. Run `charly box validate` in the repository's root to check the entry.
+  | Name | The pages |
+  |---|---|
+  | `recipe` | one for each skill |
+  | `cli` | one for each command |
+  | `registry` | the words that plugins serve, such as the kinds and the check verbs |
+  | `candy` | one for each candy, the parts that boxes are made of |
+  | `box` | one for each box, the container images |
+  | `plugin` | one for each plugin |
+  | `landing` | the landing page |
+
+- `landing` is the file the landing page is made from, `README.md` unless you name another. It counts only
+  when `projection` makes that page.
+
+Only `description` is required. Run `charly box validate` in the repository's root to check the entry. It
+refuses, for example, `projection: [landing, landing]`, because a page is listed once, and any name that is
+not in the table.
 
 Full reference: https://opencharly.ai/reference/plugin/github-com-opencharly-plugin-doc/plugin-doc/
 
