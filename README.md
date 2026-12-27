@@ -20,15 +20,14 @@ site:
 ```
 
 This repository gives the site a landing page, made from `docs/start.md`, and one page for each of its
-candies and boxes. Without `projection`, the site makes every kind of page. Run `charly box validate` in the
+candies and boxes. Only `description` has to be there. Without `projection`, the site makes every kind of page,
+the landing page too, and without `landing` it makes that one from `README.md`. Run `charly box validate` in the
 repository's root to check the entry. It refuses, for example, `projection: [landing, landing]`, because a
 page is listed once.
 
 Full reference: https://opencharly.ai/reference/plugin/github-com-opencharly-plugin-doc/plugin-doc/
 
 ## OpenCharly
-
-**The hive coding tool for you and your agents.**
 
 - Documentation: https://opencharly.ai
 - Development happens in the [opencharly/opencharly](https://github.com/opencharly/opencharly) umbrella: its README is the development setup, its `AGENTS.md` is the rulebook.
