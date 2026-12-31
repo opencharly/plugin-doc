@@ -9,7 +9,7 @@ required field.**
 **D-SITE-2 `projection` names the pages the site makes from the repository: `recipe` (one for each skill),
 `cli` (one for each command), `registry` (one for the words that plugins serve), `candy`, `box`, `plugin`
 and `landing`, each listed once.** Without `projection` the site makes every kind of page, the landing page
-too; a page listed twice is refused.
+too.
 
 **D-SITE-3 `landing` names the file the landing page is made from, `README.md` unless written.** It counts
 only when `projection` makes that page.
